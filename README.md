@@ -3,6 +3,8 @@
 An interactive, bilingual corpus of 500 Hong Kong Chinese film-title translations
 sampled from the Play It Again 2026 release-year catalogue.
 
+Live site: <https://yeung-lok-chi.github.io/Final-Project/>
+
 ## Included
 
 - A reproducible sample of 500 title pairs from 728 eligible 2026 catalogue rows
