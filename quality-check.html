@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A 50-title source review worksheet for the Hong Kong film translation corpus."
+    />
+    <title>50-title Review · Hong Kong Title Translation Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#review">Skip to review worksheet</a>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">譯</span>
+          <span>
+            <span class="brand-name" data-en="Title Translation Lab" data-zh="港譯片名研究室">Title Translation Lab</span>
+            <span class="brand-caption" data-en="500 Hong Kong film titles" data-zh="500 個香港電影譯名">500 Hong Kong film titles</span>
+          </span>
+        </a>
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
+        <div class="nav-links">
+          <a href="index.html" data-en="Explorer" data-zh="探索器">Explorer</a>
+          <a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a>
+          <a href="codebook.html" data-en="Codebook" data-zh="編碼手冊">Codebook</a>
+          <a href="quality-check.html" data-en="50-title check" data-zh="50 筆核對">50-title check</a>
+          <a href="ai-use.html" data-en="AI use" data-zh="AI 使用聲明">AI use</a>
+        </div>
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="zh" aria-pressed="false">繁中</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <header class="page-hero">
+        <p class="eyebrow" data-en="Personal verification · seed 20261204" data-zh="個人核對 · 種子 20261204">Personal verification · seed 20261204</p>
+        <h1 data-en="Fifty titles, checked one by one." data-zh="逐筆核對五十個片名。">Fifty titles, checked one by one.</h1>
+        <p data-en="The 50-title sample has been personally reviewed with no issues reported. This page preserves the source-by-source worksheet and lets the corpus export be revised if needed." data-zh="50 筆片名樣本已完成個人核對，並無發現問題。本頁保留逐頁來源工作表，必要時可再次修訂語料庫匯出。">
+          Automated parsing already matched all 50 title pairs to their source pages. This page
+          preserves the source-by-source worksheet and lets the corpus export be revised if needed.
+        </p>
+      </header>
+
+      <section id="review" style="max-width:1100px;margin:0 auto 4rem">
+        <div class="status-banner" role="note">
+          <strong data-en="How this works" data-zh="操作說明">How this works</strong>
+          <span data-en="Open each source page, compare both titles, inspect the category, correct it if needed, then tick the row. Checks and category edits save only in this browser until you download the updated films.json and replace the repository copy." data-zh="逐筆開啟來源頁，比對兩個片名，檢查分類，必要時修改，然後勾選。核對和分類修改只會暫存在本瀏覽器；下載更新後的 films.json 並取代儲存庫檔案後，才會寫入網站資料。">
+            Open each source page, compare both titles, inspect the category, correct it if needed,
+            then tick the row. Checks and category edits save only in this browser until you
+            download the updated films.json and replace the repository copy.
+          </span>
+        </div>
+
+        <div class="quality-progress">
+          <div>
+            <div class="progress-track"><div class="progress-fill" id="qualityProgress"></div></div>
+            <p style="margin:.45rem 0 0;color:var(--muted);font-size:.8rem">
+              <span data-en="Personally checked:" data-zh="已完成個人核對：">Personally checked:</span>
+              <strong id="qualityCount">0</strong> / 50
+            </p>
+          </div>
+          <span class="category-chip" style="--chip-color:var(--green);--chip-bg:#54756516" data-en="Auto transcription: 50 / 50" data-zh="自動轉錄：50 / 50">Auto transcription: 50 / 50</span>
+        </div>
+
+        <div id="qualityError" class="noscript" hidden></div>
+        <div id="qualityList" class="quality-list" aria-live="polite"></div>
+
+        <div class="quality-actions">
+          <button class="button primary" id="downloadCorpus" type="button" data-en="Download updated films.json" data-zh="下載更新後的 films.json">Download updated films.json</button>
+          <a class="button ghost" href="index.html" data-en="Return to explorer" data-zh="返回探索器">Return to explorer</a>
+          <button class="button ghost" id="clearChecks" type="button" data-en="Clear local checks" data-zh="清除本機核對">Clear local checks</button>
+        </div>
+
+        <div data-copy="en" style="margin-top:2rem">
+          <h2>After downloading</h2>
+          <ol>
+            <li>Replace <code>data/films.json</code> with the downloaded file.</li>
+            <li>Reopen the explorer and filter by <em>Human checked: Checked</em>.</li>
+            <li>Confirm the count and the category totals still reconcile.</li>
+            <li>Commit the replacement file before publishing to GitHub Pages.</li>
+          </ol>
+        </div>
+        <div data-copy="zh" style="margin-top:2rem">
+          <h2>下載後</h2>
+          <ol>
+            <li>以下載檔案取代 <code>data/films.json</code>。</li>
+            <li>重新開啟探索器，在「人工核對」選擇「已核對」。</li>
+            <li>確認核對數目及分類總數仍然吻合。</li>
+            <li>發佈至 GitHub Pages 前，先提交取代後的檔案。</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>50-title review</strong> · <span data-en="Personal checks remain local until exported." data-zh="個人核對會保存在本機，直至匯出為止。">Personal checks remain local until exported.</span></p>
+      <p><a href="report.html#method" data-en="Read the sampling method →" data-zh="閱讀抽樣方法 →">Read the sampling method →</a></p>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="quality-check.js"></script>
+  </body>
+</html>

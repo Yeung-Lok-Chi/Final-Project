@@ -1,0 +1,25 @@
+{
+  "source": "Play It Again 香港外語電影資料庫",
+  "sample_population": "Play It Again Hong Kong release-year category 2026",
+  "population_url": "https://playitagain.info/site/movies/2026/",
+  "retrieved": "2026-12-03",
+  "pages_fetched": 37,
+  "catalogue_rows_read": 739,
+  "invalid_rows_removed": 11,
+  "duplicate_rows_removed": 0,
+  "valid_candidates": 728,
+  "sampling_method": "simple random sample without replacement",
+  "random_seed": 20261203,
+  "requested_sample_size": 500,
+  "sample_size": 500,
+  "not_selected": 228,
+  "sort_after_sampling": "English source title, then source URL",
+  "filters": [
+    "English source title is non-empty",
+    "Hong Kong Chinese title is non-empty",
+    "English and Chinese titles are not identical",
+    "entries explicitly marked [沒有中文譯名] are excluded",
+    "duplicate source-title, target-title, URL triples removed"
+  ],
+  "collection_note": "Only short title pairs and source links are retained. No poster images or long prose from the source catalogue are copied."
+}

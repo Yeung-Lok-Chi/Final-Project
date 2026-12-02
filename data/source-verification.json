@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-12-02T16:48:40+00:00",
+  "check_type": "automated source-page transcription check",
+  "sample_seed": 20261204,
+  "sample_size": 50,
+  "exact_matches": 50,
+  "mismatches": [],
+  "page_errors": [],
+  "human_checked": false,
+  "completion_note": "These checks verify transcription only. The course brief requires the student to personally verify at least 50 entries and then set human_checked to true."
+}

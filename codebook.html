@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Bilingual codebook for classifying Hong Kong Chinese film title translations."
+    />
+    <title>Codebook · Hong Kong Title Translation Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#codebook">Skip to codebook</a>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">譯</span>
+          <span>
+            <span class="brand-name" data-en="Title Translation Lab" data-zh="港譯片名研究室">Title Translation Lab</span>
+            <span class="brand-caption" data-en="500 Hong Kong film titles" data-zh="500 個香港電影譯名">500 Hong Kong film titles</span>
+          </span>
+        </a>
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
+        <div class="nav-links">
+          <a href="index.html" data-en="Explorer" data-zh="探索器">Explorer</a>
+          <a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a>
+          <a href="codebook.html" data-en="Codebook" data-zh="編碼手冊">Codebook</a>
+          <a href="quality-check.html" data-en="50-title check" data-zh="50 筆核對">50-title check</a>
+          <a href="ai-use.html" data-en="AI use" data-zh="AI 使用聲明">AI use</a>
+        </div>
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="zh" aria-pressed="false">繁中</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <header class="page-hero">
+        <p class="eyebrow" data-en="Coding instrument · v1.2" data-zh="編碼工具 · v1.2">Coding instrument · v1.2</p>
+        <h1 data-en="A rule you can argue with." data-zh="一套可以檢驗的規則。">A rule you can argue with.</h1>
+        <p data-en="The codebook states what each category means, where its boundary lies, and which category wins when two patterns appear in one title." data-zh="編碼手冊界定每個分類的意義、邊界，以及同一譯名同時出現多種模式時的判斷次序。">
+          The codebook states what each category means, where its boundary lies, and which category
+          wins when two patterns appear in one title.
+        </p>
+      </header>
+
+      <div id="codebookDataError" class="status-banner" hidden></div>
+      <div class="prose-layout" id="codebook">
+        <aside class="toc" aria-label="Codebook contents">
+          <strong data-en="How to read it" data-zh="閱讀方法">How to read it</strong>
+          <a href="#priority" data-en="Decision order" data-zh="判斷次序">Decision order</a>
+          <a href="#brief-examples" data-en="Prompt examples" data-zh="指定例子">Prompt examples</a>
+          <a href="#literal" data-en="1. Literal" data-zh="1. 直譯">1. Literal</a>
+          <a href="#formula" data-en="2. Formula" data-zh="2. 公式">2. Formula</a>
+          <a href="#intertextual" data-en="3. Prior title" data-zh="3. 舊片引用">3. Prior title</a>
+          <a href="#wordplay" data-en="4. Wordplay" data-zh="4. 雙關">4. Wordplay</a>
+          <a href="#changes" data-en="Revision log" data-zh="修訂記錄">Revision log</a>
+        </aside>
+
+        <article class="longform">
+          <section id="priority">
+            <div data-copy="en">
+              <h2>Decision order</h2>
+              <p>
+                Every title is long enough to support more than one reading. To make coding
+                repeatable, apply these questions in order and stop at the first clear “yes”:
+              </p>
+              <ol>
+                <li>Does the target depend on a deliberate homophone, substitution, or double meaning?</li>
+                <li>Does it visibly reuse a prior film, franchise, television title, or established property?</li>
+                <li>Does it use a productive commercial title marker from the closed formula list?</li>
+                <li>Otherwise, is its wording primarily recoverable from the source title?</li>
+              </ol>
+              <p>
+                The order protects specific effects from being hidden inside broader patterns. For
+                example, a pun that also contains 奇緣 remains wordplay because the pun is the more
+                specific interpretation. Confidence is recorded separately from category, and the
+                residual literal category is intentionally marked at lower confidence.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>判斷次序</h2>
+              <p>
+                每個片名都可能容納多於一種解讀。為了使編碼可重複，依次回答以下問題，遇到第一個明確的「是」便停止：
+              </p>
+              <ol>
+                <li>譯名是否依賴刻意安排的諧音、改字或雙重意義？</li>
+                <li>是否明顯沿用舊片、系列、電視節目或既有作品名稱？</li>
+                <li>是否使用封閉清單內的常見商業片名標記？</li>
+                <li>若以上皆否，措辭是否主要能由英文原名推回？</li>
+              </ol>
+              <p>
+                這個次序避免較具體的效果被較寬泛的模式遮蔽。例如同時含「奇緣」的雙關仍歸入雙關，因為雙關是更具體的解釋。信心值與分類分開記錄，而本於原題的殘餘類別刻意使用較低信心。
+              </p>
+            </div>
+          </section>
+
+          <section id="brief-examples">
+            <div data-copy="en">
+              <h2>Examples supplied in the project topic</h2>
+              <p>
+                These examples guided the initial category design. They are illustrative and are
+                not all part of the random 2026 sample shown in the explorer.
+              </p>
+              <ul>
+                <li><strong>Literal:</strong> <em>Avatar</em> → 阿凡達; <em>Titanic</em> → 鐵達尼號.</li>
+                <li><strong>Formula:</strong> xx奇緣, xx俏xx, xx正傳, xx殺機, 智能xx.</li>
+                <li><strong>Prior film/topic:</strong> <em>A Bug’s Life</em> → 蟲蟲特攻隊, echoing the Hong Kong title of <em>Mission: Impossible</em>, 職業特攻隊.</li>
+                <li><strong>Wordplay:</strong> <em>Everything Everywhere All at Once</em> → 奇異女俠玩救宇宙; <em>Inherit</em> → 蚣心計.</li>
+              </ul>
+            </div>
+            <div data-copy="zh">
+              <h2>專題指定例子</h2>
+              <p>
+                以下例子用於初步設計分類。它們僅作說明，並非全部都在探索器的隨機 2026 年樣本內。
+              </p>
+              <ul>
+                <li><strong>直譯：</strong><em>Avatar</em> → 阿凡達；<em>Titanic</em> → 鐵達尼號。</li>
+                <li><strong>套用公式：</strong>xx奇緣、xx俏xx、xx正傳、xx殺機、智能xx。</li>
+                <li><strong>以往電影／話題：</strong><em>A Bug’s Life</em> → 蟲蟲特攻隊，呼應《職業特攻隊》的香港譯名。</li>
+                <li><strong>雙關：</strong><em>Everything Everywhere All at Once</em> → 奇異女俠玩救宇宙；<em>Inherit</em> → 蚣心計。</li>
+              </ul>
+            </div>
+          </section>
+
+          <section id="literal" class="codebook-entry">
+            <span class="codebook-number">01</span>
+            <div>
+              <div data-copy="en">
+                <h2>Literal / source-anchored</h2>
+                <p><strong>Sample count:</strong> <span data-count="literal">416 · 83.2%</span></p>
+                <div class="definition-grid">
+                  <div><strong>Definition</strong><p>The target primarily transfers the source title’s referential meaning or sound, with no more specific coded mechanism taking precedence.</p></div>
+                  <div><strong>Theory source</strong><p>Vinay and Darbelnet’s direct procedures, especially borrowing, calque, and literal translation; Toury’s discussion of adequacy and acceptability in translational norms.</p></div>
+                  <div><strong>Decision rule</strong><p>Assign after wordplay, prior-title reference, and formula markers have been ruled out. Includes faithful semantic rephrasing and transliteration, not only word-for-word matching.</p></div>
+                  <div><strong>Confidence</strong><p>0.66 by design. This is the broadest residual category and should receive the most human scrutiny.</p></div>
+                </div>
+                <h3>Positive example</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/03/war-machine-2/" target="_blank" rel="noreferrer">War Machine → 侵略機器</a></p>
+                <h3>Negative example</h3>
+                <p class="example-pair">The Breadwinner → 家庭主夫 is not literal because it reverses the stock role term 家庭主婦.</p>
+                <h3>Boundary case</h3>
+                <p class="example-pair">The Electric Kiss → 觸電奇緣 carries the source meaning but adds 奇緣, a listed formula. It is therefore assigned to Formula.</p>
+              </div>
+              <div data-copy="zh">
+                <h2>直譯／本於原題</h2>
+                <p><strong>樣本數目：</strong><span data-count="literal">416 · 83.2%</span></p>
+                <div class="definition-grid">
+                  <div><strong>定義</strong><p>譯名主要轉移英文原名的指稱意義或聲音，且沒有更明確的編碼機制優先適用。</p></div>
+                  <div><strong>理論來源</strong><p>Vinay 與 Darbelnet 的「借詞、仿造、直譯」等直接翻譯程序；Toury 關於翻譯規範中「充分性」及「可接受性」的討論。</p></div>
+                  <div><strong>判斷規則</strong><p>只有在雙關、舊片引用和公式標記都被排除後才使用。此類包括忠實的語意改寫和音譯，不限於逐字對應。</p></div>
+                  <div><strong>信心</strong><p>設計上為 0.66。這是最寬泛的殘餘類別，最需要人工檢查。</p></div>
+                </div>
+                <h3>正面例子</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/03/war-machine-2/" target="_blank" rel="noreferrer">War Machine → 侵略機器</a></p>
+                <h3>反面例子</h3>
+                <p class="example-pair">The Breadwinner → 家庭主夫 並非直譯，因為它反轉了固定角色詞「家庭主婦」。</p>
+                <h3>邊界例子</h3>
+                <p class="example-pair">The Electric Kiss → 觸電奇緣 保留原意，但加入清單中的公式標記「奇緣」，因此歸入公式。</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="formula" class="codebook-entry">
+            <span class="codebook-number">02</span>
+            <div>
+              <div data-copy="en">
+                <h2>Commercial formula</h2>
+                <p><strong>Sample count:</strong> <span data-count="formula">30 · 6.0%</span></p>
+                <div class="definition-grid">
+                  <div><strong>Definition</strong><p>The target uses a productive Hong Kong title pattern to signal genre, excitement, romance, danger, or familiarity.</p></div>
+                  <div><strong>Theory source</strong><p>Toury’s translational norms and Vermeer’s Skopos theory: the title serves a target-audience and promotional purpose within a recurring convention.</p></div>
+                  <div><strong>Decision rule</strong><p>Assign when a term from the closed marker set occurs: 奇緣, 總動員, 特攻隊, 殺機, 正傳, 奇兵, 殺神, 神探, 秘史, 風暴, 大冒險, 大作戰, 迷蹤, 疑案, 生死線, 大崩壞, 大滅絕, 智能, or 末日.</p></div>
+                  <div><strong>Confidence</strong><p>0.82. The marker is explicit, though a human still decides whether the marker is truly being used as a template.</p></div>
+                </div>
+                <h3>Positive example</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/06/husbands-in-action/" target="_blank" rel="noreferrer">Husbands in Action → 人夫總動員</a></p>
+                <h3>Negative example</h3>
+                <p class="example-pair">Minions and Monsters → 迷你兵團與大怪獸 is descriptive; the words 兵團 and 大怪獸 are not listed formula markers.</p>
+                <h3>Boundary case</h3>
+                <p class="example-pair">A Bug’s Life → 蟲蟲特攻隊 is discussed in the project brief as a reference to Mission: Impossible’s 職業特攻隊. The title pairs a formula marker with a prior-title echo; the intertextual reference is the more specific historical evidence.</p>
+              </div>
+              <div data-copy="zh">
+                <h2>套用公式</h2>
+                <p><strong>樣本數目：</strong><span data-count="formula">30 · 6.0%</span></p>
+                <div class="definition-grid">
+                  <div><strong>定義</strong><p>譯名使用具生產力的香港片名格式，以提示類型、刺激、愛情、危險或熟悉感。</p></div>
+                  <div><strong>理論來源</strong><p>Toury 的翻譯規範及 Vermeer 的目的論：片名服務目標觀眾和宣傳目的，並在重複出現的慣例中運作。</p></div>
+                  <div><strong>判斷規則</strong><p>出現封閉標記清單中的詞語時歸入此類，例如奇緣、總動員、特攻隊、殺機、正傳、奇兵、殺神、神探、秘史、風暴、大冒險、大作戰、迷蹤、疑案、生死線、大崩壞、大滅絕、智能、末日。</p></div>
+                  <div><strong>信心</strong><p>0.82。標記明確，但人工仍須判斷該詞是否真的作為公式使用。</p></div>
+                </div>
+                <h3>正面例子</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/06/husbands-in-action/" target="_blank" rel="noreferrer">Husbands in Action → 人夫總動員</a></p>
+                <h3>反面例子</h3>
+                <p class="example-pair">Minions and Monsters → 迷你兵團與大怪獸 屬描述性翻譯；兵團和大怪獸不在公式標記清單內。</p>
+                <h3>邊界例子</h3>
+                <p class="example-pair">課程說明以 A Bug’s Life → 蟲蟲特攻隊 作為《職業特攻隊》的引用例子。此譯名同時含公式標記和舊片回聲；由於已有具體的互文證據，應優先歸入舊片引用。</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="intertextual" class="codebook-entry">
+            <span class="codebook-number">03</span>
+            <div>
+              <div data-copy="en">
+                <h2>Intertextual / prior-title reference</h2>
+                <p><strong>Sample count:</strong> <span data-count="intertextual">38 · 7.6%</span></p>
+                <div class="definition-grid">
+                  <div><strong>Definition</strong><p>The target gains meaning by reusing an earlier film or franchise rendering, a television title, or a familiar cultural expression.</p></div>
+                  <div><strong>Theory source</strong><p>Kristeva’s concept of intertextuality: meaning is produced through relations among texts, not in isolation. Translation norms also explain why established franchise names are retained.</p></div>
+                  <div><strong>Decision rule</strong><p>Assign when a source page visibly continues an earlier Chinese franchise name, a sequel reuses a prior title, or the target adopts a recognisable text or title frame. Record the reference in the reason field.</p></div>
+                  <div><strong>Confidence</strong><p>0.90 for the explicit audit list and known franchise continuations. Wider cultural allusions need further human review.</p></div>
+                </div>
+                <h3>Positive example</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/09/no-rest-for-the-wicked/" target="_blank" rel="noreferrer">No Rest for the Wicked → 我和殭屍有個虐戀</a> echoes the television title 我和殭屍有個約會.</p>
+                <h3>Negative example</h3>
+                <p class="example-pair">War Machine → 侵略機器 does not require knowledge of an earlier Chinese title.</p>
+                <h3>Boundary case</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/08/camp-rock-2-the-final-jam/" target="_blank" rel="noreferrer">Camp Rock 2: The Final Jam → 搖滾夏令營 2</a> is semantically close to a literal translation, but the consistent franchise name is the key commercial strategy, so it is coded as intertextual continuity.</p>
+              </div>
+              <div data-copy="zh">
+                <h2>借用舊片／話題</h2>
+                <p><strong>樣本數目：</strong><span data-count="intertextual">38 · 7.6%</span></p>
+                <div class="definition-grid">
+                  <div><strong>定義</strong><p>譯名透過沿用舊片或系列的中文名稱、電視劇名或熟悉文化表達，而取得額外意義。</p></div>
+                  <div><strong>理論來源</strong><p>Kristeva 的互文性概念：意義在文本之間的關係中產生，而非孤立存在。翻譯規範也可解釋為何既有系列名稱會被保留。</p></div>
+                  <div><strong>判斷規則</strong><p>若來源頁明顯延續既有中文系列名稱、續集沿用前作譯名，或譯名採用可辨識的文本／片名句式，便歸入此類，並在理由欄記錄引用來源。</p></div>
+                  <div><strong>信心</strong><p>明示審核清單及已知系列延續為 0.90。較寬泛的文化引用仍需人工進一步檢查。</p></div>
+                </div>
+                <h3>正面例子</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/09/no-rest-for-the-wicked/" target="_blank" rel="noreferrer">No Rest for the Wicked → 我和殭屍有個虐戀</a> 呼應電視劇名《我和殭屍有個約會》。</p>
+                <h3>反面例子</h3>
+                <p class="example-pair">War Machine → 侵略機器 不需要認識另一部中文作品便能理解。</p>
+                <h3>邊界例子</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/08/camp-rock-2-the-final-jam/" target="_blank" rel="noreferrer">Camp Rock 2: The Final Jam → 搖滾夏令營 2</a> 字面上接近直譯，但沿用系列中文名稱是主要商業策略，因此歸入系列互文。</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="wordplay" class="codebook-entry">
+            <span class="codebook-number">04</span>
+            <div>
+              <div data-copy="en">
+                <h2>Wordplay / homophony</h2>
+                <p><strong>Sample count:</strong> <span data-count="wordplay">16 · 3.2%</span></p>
+                <div class="definition-grid">
+                  <div><strong>Definition</strong><p>The target depends on a phonetic resemblance, character substitution, or double meaning that changes the title’s effect rather than only its propositional content.</p></div>
+                  <div><strong>Theory source</strong><p>Delabastita’s work on wordplay and translation: puns combine form and meaning, and translators may reproduce, replace, compensate for, or lose the effect.</p></div>
+                  <div><strong>Decision rule</strong><p>Assign only when the analyst can name the base expression and the substituted sound or character. Record that explanation. Mere cleverness or free adaptation is not enough.</p></div>
+                  <div><strong>Confidence</strong><p>0.88 for the explicit audit list: each entry has a documented reconstruction of the pun, while the intended effect remains open to a Cantonese-speaking reviewer.</p></div>
+                </div>
+                <h3>Positive example</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/01/big-fake-the/" target="_blank" rel="noreferrer">The Big Fake → 偽術奇才</a> replaces 藝 in 藝術奇才 with 偽.</p>
+                <h3>Negative example</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/08/electric-kiss-thela-venus-electrique/" target="_blank" rel="noreferrer">The Electric Kiss → 觸電奇緣</a> adds a formula, but the analyst cannot reconstruct a second stable meaning from a substitution.</p>
+                <h3>Boundary case</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/09/breadwinner-the-2/" target="_blank" rel="noreferrer">The Breadwinner → 家庭主夫</a> also performs semantic transcreation. It is coded as wordplay because replacing 婦 with 夫 produces the release’s central joke.</p>
+              </div>
+              <div data-copy="zh">
+                <h2>雙關／諧音</h2>
+                <p><strong>樣本數目：</strong><span data-count="wordplay">16 · 3.2%</span></p>
+                <div class="definition-grid">
+                  <div><strong>定義</strong><p>譯名依賴語音相似、改字或雙重意義，改變的不只是命題內容，也包括片名效果。</p></div>
+                  <div><strong>理論來源</strong><p>Delabastita 關於雙關與翻譯的研究：雙關同時結合形式和意義；譯者可重現、替代、補償或失去原效果。</p></div>
+                  <div><strong>判斷規則</strong><p>只有分析者能指出原有表達，以及被替代的聲音或文字時才歸入此類，並須記錄解釋。純粹「有趣」或自由改寫並不足夠。</p></div>
+                  <div><strong>信心</strong><p>明示審核清單為 0.88：每一筆都能具體重建雙關，但實際效果仍須由粵語者判斷。</p></div>
+                </div>
+                <h3>正面例子</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/01/big-fake-the/" target="_blank" rel="noreferrer">The Big Fake → 偽術奇才</a> 把「藝術奇才」的「藝」改為「偽」。</p>
+                <h3>反面例子</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/08/electric-kiss-thela-venus-electrique/" target="_blank" rel="noreferrer">The Electric Kiss → 觸電奇緣</a> 加入公式，但分析者無法由改字重建另一個穩定意義。</p>
+                <h3>邊界例子</h3>
+                <p class="example-pair"><a href="https://playitagain.info/site/2026/09/breadwinner-the-2/" target="_blank" rel="noreferrer">The Breadwinner → 家庭主夫</a> 同時屬語意改寫。因「婦」改成「夫」構成作品上映時的中心笑點，所以歸入雙關。</p>
+              </div>
+            </div>
+          </section>
+
+          <section id="changes">
+            <div data-copy="en">
+              <h2>Revision log</h2>
+              <h3>v1.2 · 3 December 2026</h3>
+              <p>
+                Added explicit wordplay entries after discovering that automatic formula and
+                pattern matching missed idiom substitutions such as 偽術奇才 and 肌情告急.
+                Introduced logical subpatterns for the treemap.
+              </p>
+              <h3>v1.1 · 3 December 2026</h3>
+              <p>
+                Added a filter excluding rows explicitly marked 沒有中文譯名. A pilot review of the
+                first provisional sample found 11 such records; the sample was redrawn with the same
+                seed after the rule changed.
+              </p>
+              <h3>v1.0 · 3 December 2026</h3>
+              <p>
+                Established four categories required by the project topic and adopted the decision
+                order: wordplay, prior-title/property reference, formula, then source-anchored
+                residual.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>修訂記錄</h2>
+              <h3>v1.2 · 2026 年 12 月 3 日</h3>
+              <p>
+                加入明示雙關記錄，因為自動公式及字詞模式漏掉了「偽術奇才」、「肌情告急」等成語改字。樹狀圖亦加入邏輯子模式。
+              </p>
+              <h3>v1.1 · 2026 年 12 月 3 日</h3>
+              <p>
+                加入排除明確標示「沒有中文譯名」的規則。初版暫定樣本的前段檢查發現 11 筆此類記錄；修改規則後以相同種子重新抽樣。
+              </p>
+              <h3>v1.0 · 2026 年 12 月 3 日</h3>
+              <p>
+                按專題指定的四類建立分類，並採用判斷次序：雙關、舊片／既有作品引用、公式、本於原題的殘餘分類。
+              </p>
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>Codebook v1.2</strong> · <span data-en="Prepared for the 500-title 2026 sample." data-zh="供 2026 年 500 筆片名樣本使用。">Prepared for the 500-title 2026 sample.</span></p>
+      <p><a href="index.html" data-en="Test the codebook in the explorer →" data-zh="在探索器試用編碼手冊 →">Test the codebook in the explorer →</a></p>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="codebook.js"></script>
+  </body>
+</html>

@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="An interactive corpus of 500 Hong Kong Chinese film title translations from the 2026 Play It Again catalogue."
+    />
+    <title>Hong Kong Title Translation Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#explorer">Skip to corpus explorer</a>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">譯</span>
+          <span>
+            <span class="brand-name" data-en="Title Translation Lab" data-zh="港譯片名研究室">Title Translation Lab</span>
+            <span class="brand-caption" data-en="500 Hong Kong film titles" data-zh="500 個香港電影譯名">500 Hong Kong film titles</span>
+          </span>
+        </a>
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
+        <div class="nav-links">
+          <a href="index.html" data-en="Explorer" data-zh="探索器">Explorer</a>
+          <a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a>
+          <a href="codebook.html" data-en="Codebook" data-zh="編碼手冊">Codebook</a>
+          <a href="quality-check.html" data-en="50-title check" data-zh="50 筆核對">50-title check</a>
+          <a href="ai-use.html" data-en="AI use" data-zh="AI 使用聲明">AI use</a>
+        </div>
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="zh" aria-pressed="false">繁中</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow" data-en="Play It Again · Hong Kong, 2026" data-zh="故影集 · 香港，2026">Play It Again · Hong Kong, 2026</p>
+          <h1>
+            <span data-copy="en">Lost in <em>translation?</em></span>
+            <span data-copy="zh">片名<em>翻譯</em>的<br />香港想像</span>
+          </h1>
+          <p class="hero-lede" data-en="A fixed-seed sample of 500 English-language film titles and their Hong Kong Chinese renderings, coded for literal transfer, commercial formulas, intertextual echoes, and wordplay." data-zh="以固定隨機種子抽取 500 部外語電影的英文原名與香港中文譯名，分析直譯、套用公式、互文借用和雙關諧音四種策略。">
+            A fixed-seed sample of 500 English-language film titles and their Hong Kong Chinese
+            renderings, coded for literal transfer, commercial formulas, intertextual echoes, and
+            wordplay.
+          </p>
+        </div>
+        <aside class="hero-notes" aria-label="Project facts">
+          <p class="project-label" data-en="Corpus desk notes" data-zh="語料庫手記">Corpus desk notes</p>
+          <div class="hero-stat">
+            <span data-en="Source" data-zh="來源">Source</span>
+            <strong>Play It Again</strong>
+          </div>
+          <div class="hero-stat">
+            <span data-en="Release-year frame" data-zh="上映年份範圍">Release-year frame</span>
+            <strong>2026</strong>
+          </div>
+          <div class="hero-stat">
+            <span data-en="Random seed" data-zh="隨機種子">Random seed</span>
+            <strong>20261203</strong>
+          </div>
+          <p data-en="Only short title pairs are published. Every row links back to its source page." data-zh="網站只刊載簡短片名對照，每一筆均連回原始資料頁。">
+            Only short title pairs are published. Every row links back to its source page.
+          </p>
+        </aside>
+      </section>
+
+      <section class="explorer-shell" id="explorer" aria-labelledby="explorerTitle">
+        <h2 id="explorerTitle" class="visually-hidden">Corpus explorer</h2>
+        <div class="control-bar">
+          <div class="field">
+            <label for="search" data-en="Search" data-zh="搜尋">Search</label>
+            <input
+              id="search"
+              type="search"
+              autocomplete="off"
+              data-placeholder-en="English, Chinese, category or ID…"
+              data-placeholder-zh="英文、中文、分類或編號…"
+              placeholder="English, Chinese, category or ID…"
+            />
+          </div>
+          <div class="field">
+            <label for="categoryFilter" data-en="Strategy" data-zh="翻譯策略">Strategy</label>
+            <select id="categoryFilter">
+              <option value="all" data-en="All categories" data-zh="全部分類">All categories</option>
+              <option value="literal" data-en="Literal / source-anchored" data-zh="直譯／本於原題">Literal / source-anchored</option>
+              <option value="formula" data-en="Commercial formula" data-zh="套用公式">Commercial formula</option>
+              <option value="intertextual" data-en="Prior title / topic" data-zh="借用舊片／話題">Prior title / topic</option>
+              <option value="wordplay" data-en="Wordplay / homophony" data-zh="雙關／諧音">Wordplay / homophony</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="humanFilter" data-en="Human checked" data-zh="人工核對">Human checked</label>
+            <select id="humanFilter">
+              <option value="all" data-en="All review states" data-zh="全部核對狀態">All review states</option>
+              <option value="yes" data-en="Checked" data-zh="已核對">Checked</option>
+              <option value="no" data-en="Not yet checked" data-zh="尚未核對">Not yet checked</option>
+            </select>
+          </div>
+          <div style="display:flex;gap:.45rem;flex-wrap:wrap">
+            <button class="button ghost" id="resetFilters" type="button" data-en="Reset" data-zh="重設">Reset</button>
+            <button class="button primary" id="shareView" type="button" data-en="Share view" data-zh="分享此檢視">Share view</button>
+          </div>
+        </div>
+
+        <div class="status-banner" role="note">
+          <strong data-en="Review status" data-zh="核對狀態">Review status</strong>
+          <span data-en="50 of 500 titles have been personally source-checked with no issues reported. The remaining 450 category assignments are AI-assisted drafts." data-zh="500 筆片名中已有 50 筆完成個人來源核對，並無發現問題；其餘 450 筆分類仍屬 AI 輔助初稿。">
+            50 of 500 titles have been personally source-checked with no issues reported. The
+            remaining 450 category assignments are AI-assisted drafts.
+          </span>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi">
+            <span class="kpi-label" data-en="Filtered titles" data-zh="篩選片名">Filtered titles</span>
+            <strong class="kpi-value" id="kpiFiltered">500</strong>
+            <span class="kpi-note" id="progressText">500 of 500 titles shown</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label" data-en="Largest strategy" data-zh="最大策略">Largest strategy</span>
+            <strong class="kpi-value" id="kpiTop">83%</strong>
+            <span class="kpi-note" id="kpiTopNote">Literal / source-anchored</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label" data-en="Non-literal" data-zh="非直譯">Non-literal</span>
+            <strong class="kpi-value" id="kpiDistinct">84</strong>
+            <span class="kpi-note" id="kpiDistinctNote">16.8%</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label" data-en="Human checked" data-zh="人工核對">Human checked</span>
+            <strong class="kpi-value" id="kpiHuman">0</strong>
+            <span class="kpi-note" id="kpiHumanNote">50 / 500 personally verified</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-label" data-en="Mean coding confidence" data-zh="平均編碼信心">Mean coding confidence</span>
+            <strong class="kpi-value" id="kpiConfidence">68%</strong>
+            <span class="kpi-note" data-en="Lower for the residual category" data-zh="殘餘分類信心較低">Lower for the residual category</span>
+          </div>
+        </div>
+
+        <div id="appError" class="noscript" hidden></div>
+        <noscript>
+          <p class="noscript">
+            This explorer needs JavaScript. You can still read the
+            <a href="codebook.html">codebook</a> and <a href="report.html">learning report</a>.
+          </p>
+        </noscript>
+
+        <div class="chart-grid">
+          <article class="card span-4">
+            <div class="card-heading">
+              <div>
+                <p class="card-kicker" data-en="Overview · Donut" data-zh="概覽 · 圓環圖">Overview · Donut</p>
+                <h2 data-en="Four strategies" data-zh="四種策略">Four strategies</h2>
+              </div>
+              <span class="small-label" id="resultCount">500</span>
+            </div>
+            <div id="donutChart" class="chart-stage"></div>
+            <p class="card-caption" data-en="How are the currently filtered titles distributed across the four coding categories?" data-zh="目前篩選出的片名如何分佈於四個編碼分類？">
+              How are the currently filtered titles distributed across the four coding categories?
+            </p>
+          </article>
+
+          <article class="card span-8">
+            <div class="card-heading">
+              <div>
+                <p class="card-kicker" data-en="Hierarchy · Treemap" data-zh="層級 · 樹狀圖">Hierarchy · Treemap</p>
+                <h2 data-en="Which patterns sit inside each strategy?" data-zh="各策略之中有何子模式？">Which patterns sit inside each strategy?</h2>
+              </div>
+            </div>
+            <div id="treemapChart" class="chart-stage"></div>
+            <p class="card-caption" data-en="How are the filtered titles broken down from broad strategy into specific title patterns?" data-zh="篩選片名如何由大類策略細分至具體片名模式？">
+              How are the filtered titles broken down from broad strategy into specific title patterns?
+            </p>
+          </article>
+
+          <article class="card span-7">
+            <div class="card-heading">
+              <div>
+                <p class="card-kicker" data-en="Relational · Network" data-zh="關係 · 網絡圖">Relational · Network</p>
+                <h2 data-en="Words that travel together" data-zh="共同出現的詞語">Words that travel together</h2>
+              </div>
+            </div>
+            <div class="chart-controls">
+              <div class="field">
+                <label for="networkTop" data-en="Terms per side" data-zh="每邊詞彙數">Terms per side</label>
+                <div class="range-wrap">
+                  <input id="networkTop" type="range" min="4" max="10" value="7" step="1" />
+                  <output id="networkTopValue">7</output>
+                </div>
+              </div>
+              <div class="field">
+                <label for="networkWeight" data-en="Minimum links" data-zh="最低連線數">Minimum links</label>
+                <div class="range-wrap">
+                  <input id="networkWeight" type="range" min="1" max="5" value="1" step="1" />
+                  <output id="networkWeightValue">1</output>
+                </div>
+              </div>
+            </div>
+            <div id="networkChart" class="network-stage"></div>
+            <p class="card-caption" data-en="Which English title words most often co-occur with distinctive Chinese title terms in the filtered sample?" data-zh="在篩選樣本中，哪些英文片名詞彙最常與特定的中文譯名用語共同出現？">
+              Which English title words most often co-occur with distinctive Chinese title terms
+              in the filtered sample?
+            </p>
+          </article>
+
+          <article class="card span-5">
+            <div class="card-heading">
+              <div>
+                <p class="card-kicker" data-en="Lexical · KWIC" data-zh="詞彙 · 語境共現">Lexical · KWIC</p>
+                <h2 data-en="Read the pair in context" data-zh="在語境中閱讀片名對照">Read the pair in context</h2>
+              </div>
+            </div>
+            <div class="kwic-term-bar">
+              <label class="field">
+                <span class="small-label" data-en="Concordance term" data-zh="共現詞語">Concordance term</span>
+                <select id="kwicTerm"></select>
+              </label>
+              <button class="button ghost" type="button" onclick="document.querySelector('#explorer').scrollIntoView({behavior:'smooth'})">
+                <span data-en="Keep filters" data-zh="保留篩選">Keep filters</span>
+              </button>
+            </div>
+            <div id="kwicList" class="kwic-list"></div>
+            <p class="card-caption" data-en="How does the selected word or character sequence recur across the currently filtered English–Chinese title pairs?" data-zh="所選詞語或字串如何在目前的英中片名對照中重複出現？">
+              How does the selected word or character sequence recur across the currently filtered
+              English–Chinese title pairs?
+            </p>
+          </article>
+
+          <article class="card span-12">
+            <div class="card-heading">
+              <div>
+                <p class="card-kicker" data-en="Tabular · Data grid" data-zh="表格 · 資料網格">Tabular · Data grid</p>
+                <h2 data-en="The evidence behind every chart" data-zh="每張圖表背後的原始記錄">The evidence behind every chart</h2>
+              </div>
+            </div>
+            <div class="table-toolbar">
+              <span class="table-count" id="tableCount">500 records</span>
+              <button class="button ghost" id="exportCSV" type="button" data-en="Export filtered CSV" data-zh="匯出篩選 CSV">Export filtered CSV</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th><button type="button" data-sort="source_text">Original title</button></th>
+                    <th><button type="button" data-sort="target_text">Hong Kong title</button></th>
+                    <th><button type="button" data-sort="category">Category</button></th>
+                    <th><span data-en="Human checked" data-zh="人工核對">Human checked</span></th>
+                    <th><span data-en="Source" data-zh="來源">Source</span></th>
+                  </tr>
+                </thead>
+                <tbody id="filmsBody"></tbody>
+              </table>
+            </div>
+            <p class="card-caption" data-en="Can I inspect, sort, and audit every title pair represented by the visualizations?" data-zh="我能否檢查、排序並審核每張圖表所代表的片名對照？">
+              Can I inspect, sort, and audit every title pair represented by the visualizations?
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="method-strip" aria-label="Method summary">
+        <div class="method-item">
+          <span>01</span>
+          <h3 data-en="Population" data-zh="研究母體">Population</h3>
+          <p data-en="739 titles in Play It Again’s Hong Kong 2026 release-year index." data-zh="故影集香港 2026 年上映片目共 739 筆。">739 titles in Play It Again’s Hong Kong 2026 release-year index.</p>
+        </div>
+        <div class="method-item">
+          <span>02</span>
+          <h3 data-en="Sample" data-zh="抽樣">Sample</h3>
+          <p data-en="500 drawn without replacement using fixed seed 20261203." data-zh="以固定種子 20261203 無放回抽取 500 筆。">500 drawn without replacement using fixed seed 20261203.</p>
+        </div>
+        <div class="method-item">
+          <span>03</span>
+          <h3 data-en="Code" data-zh="編碼">Code</h3>
+          <p data-en="Wordplay and prior-title references are explicit audits; formulas use a closed set of markers." data-zh="雙關及舊片引用採明示審核；公式分類使用封閉標記清單。">Wordplay and prior-title references are explicit audits; formulas use a closed set of markers.</p>
+        </div>
+        <div class="method-item">
+          <span>04</span>
+          <h3 data-en="Check" data-zh="核對">Check</h3>
+          <p data-en="A fixed 50-title sample has a source-by-source review page." data-zh="50 筆固定樣本設有逐頁來源核對工具。">A fixed 50-title sample has a source-by-source review page.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>Title Translation Lab</strong> · <span data-en="A student corpus project for Translation Technology in the Age of AI, CUHK." data-zh="香港中文大學「人工智能時代的翻譯科技」學生語料庫專題。">A student corpus project for Translation Technology in the Age of AI, CUHK.</span></p>
+      <p data-en="Source: Play It Again 故影集. Each title pair links to its catalogue page. Retrieved 3 December 2026." data-zh="來源：故影集。每筆片名對照均連至目錄原頁；擷取日期為 2026 年 12 月 3 日。">Source: Play It Again 故影集. Each title pair links to its catalogue page. Retrieved 3 December 2026.</p>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

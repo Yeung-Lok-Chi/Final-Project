@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="AI use declaration for the Hong Kong film title corpus project." />
+    <title>AI Use Declaration · Hong Kong Title Translation Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#declaration">Skip to AI use declaration</a>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">譯</span>
+          <span>
+            <span class="brand-name" data-en="Title Translation Lab" data-zh="港譯片名研究室">Title Translation Lab</span>
+            <span class="brand-caption" data-en="500 Hong Kong film titles" data-zh="500 個香港電影譯名">500 Hong Kong film titles</span>
+          </span>
+        </a>
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
+        <div class="nav-links">
+          <a href="index.html" data-en="Explorer" data-zh="探索器">Explorer</a>
+          <a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a>
+          <a href="codebook.html" data-en="Codebook" data-zh="編碼手冊">Codebook</a>
+          <a href="quality-check.html" data-en="50-title check" data-zh="50 筆核對">50-title check</a>
+          <a href="ai-use.html" data-en="AI use" data-zh="AI 使用聲明">AI use</a>
+        </div>
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="zh" aria-pressed="false">繁中</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <header class="page-hero">
+        <p class="eyebrow" data-en="AI use declaration" data-zh="AI 使用聲明">AI use declaration</p>
+        <h1 data-en="Where AI helped, and where judgement remains human." data-zh="AI 協助了甚麼，判斷仍須由人負責。">Where AI helped, and where judgement remains human.</h1>
+        <p data-en="A brief, verifiable account of the tools, tasks, errors, and checks involved in this project." data-zh="簡要說明本專題使用的工具、任務、錯誤及檢查方式。">
+          A brief, verifiable account of the tools, tasks, errors, and checks involved in this project.
+        </p>
+      </header>
+
+      <div class="prose-layout" id="declaration">
+        <aside class="toc" aria-label="Declaration contents">
+          <strong data-en="On this page" data-zh="本頁內容">On this page</strong>
+          <a href="#tools" data-en="Tools" data-zh="工具">Tools</a>
+          <a href="#division" data-en="Division of work" data-zh="分工">Division of work</a>
+          <a href="#prompts" data-en="Useful prompts" data-zh="有效提示">Useful prompts</a>
+          <a href="#error" data-en="What went wrong" data-zh="AI 的錯誤">What went wrong</a>
+          <a href="#limits" data-en="Responsibility" data-zh="責任">Responsibility</a>
+        </aside>
+
+        <article class="longform">
+          <section id="tools">
+            <div data-copy="en">
+              <h2>Tools used</h2>
+              <p>
+                I used OpenAI Codex, a GPT-5-based coding assistant in the Codex desktop
+                environment. Supporting tools included Git and Python for collection and validation.
+                The public source was Play It Again’s Hong Kong foreign-film catalogue. No external
+                model was used to invent titles or translations.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>使用工具</h2>
+              <p>
+                我使用 Codex 桌面環境中基於 GPT-5 的 OpenAI Codex 編碼助理，輔助工具包括 Git 及 Python，用於資料收集和驗證。公開來源為故影集香港外語電影資料庫。沒有使用其他模型生成不存在的片名或譯名。
+              </p>
+            </div>
+          </section>
+
+          <section id="division">
+            <div data-copy="en">
+              <h2>What AI did and what I checked</h2>
+              <h3>AI-assisted work</h3>
+              <ul>
+                <li>Read and clean the public 2026 catalogue index.</li>
+                <li>Implement the fixed-seed sampling procedure and preserve source URLs.</li>
+                <li>Draft and apply the four-category codebook, including a priority order.</li>
+                <li>Build the static bilingual corpus explorer, linked visualizations, report, and data exports.</li>
+                <li>Run an automated comparison of 50 sampled title pairs against their individual source pages.</li>
+              </ul>
+              <h3>Human work completed or still required</h3>
+              <ul>
+                <li>The student personally checked the fixed 50-title sample and reported no title or category issues.</li>
+                <li>Confirm the topic, definitions, examples, and final public claims.</li>
+                <li>Review the remaining 450 AI-assisted category assignments before the oral presentation.</li>
+                <li>Check the final rendering, numbers, repository, and GitHub Pages publication.</li>
+              </ul>
+              <p>
+                The automated transcription check produced 50 exact matches. The separate personal
+                review was then completed with no reported issues, and those 50 records now have
+                <code>human_checked=true</code>.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>AI 的工作與我的檢查</h2>
+              <h3>AI 協助的工作</h3>
+              <ul>
+                <li>讀取和整理公開的 2026 年片目索引。</li>
+                <li>執行固定種子抽樣並保留來源網址。</li>
+                <li>草擬及套用四類編碼手冊，包括判斷次序。</li>
+                <li>建立雙語靜態語料庫探索器、連動圖表、報告及資料匯出功能。</li>
+                <li>自動將 50 組抽樣片名與逐部電影原頁比對。</li>
+              </ul>
+              <h3>已完成及仍須由人完成的工作</h3>
+              <ul>
+                <li>學生已親身核對固定 50 筆樣本，並表示片名及分類均無問題。</li>
+                <li>確認專題方向、定義、例子及最終公開說法。</li>
+                <li>口頭報告前檢視其餘 450 筆 AI 輔助分類。</li>
+                <li>檢查最終顯示、數字、儲存庫及 GitHub Pages 發佈。</li>
+              </ul>
+              <p>
+                50 筆自動轉錄比對全部一致；其後的個人核對亦已完成，並無發現問題，這 50 筆現已標記為 <code>human_checked=true</code>。
+              </p>
+            </div>
+          </section>
+
+          <section id="prompts">
+            <div data-copy="en">
+              <h2>Example prompts that worked well</h2>
+              <div class="callout">
+                <p>
+                  “Sample from the complete public record set, not from titles you find interesting.
+                  Record the population size, every exclusion, the random seed, and the number of
+                  valid candidates before drawing 500.”
+                </p>
+              </div>
+              <div class="callout">
+                <p>
+                  “For every category, give a positive example, a negative example, and a boundary
+                  case. State which category wins when two strategies appear together, and make the
+                  interaction rules visible in the site rather than hiding them in code.”
+                </p>
+              </div>
+            </div>
+            <div data-copy="zh">
+              <h2>有效的提示例子</h2>
+              <div class="callout">
+                <p>
+                  「從完整公開記錄抽樣，不要只挑你覺得有趣的片名。先記錄母體數、所有剔除項、隨機種子和合資格候選數，再抽取 500 筆。」
+                </p>
+              </div>
+              <div class="callout">
+                <p>
+                  「每類提供正面例子、反面例子和邊界例子。說明同一片名同時出現兩種策略時哪一類優先，並把互動規則公開在網站，而不是藏在程式內。」
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section id="error">
+            <div data-copy="en">
+              <h2>One thing AI got wrong</h2>
+              <p>
+                The first provisional collection treated the text “沒有中文譯名” as a valid Chinese
+                title. Eleven rows therefore entered a draft sample even though they explicitly said
+                that no Chinese title existed. I noticed this by reading the extracted titles rather
+                than trusting the row count. I added an exclusion rule and redrew the sample with the
+                same seed before the final coding pass.
+              </p>
+              <p>
+                A second limitation was classification. Initial keyword matching missed idiom
+                substitutions such as <em>偽術奇才</em> and <em>肌情告急</em>. The solution was not to
+                hide the limitation, but to add an explicit wordplay audit and a lower-confidence
+                residual category for human review.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>AI 出錯的地方</h2>
+              <p>
+                第一次暫定收集把「沒有中文譯名」當成有效的香港中文譯名，令 11 行明明已明確表示沒有中文譯名的記錄進入暫定樣本。我不是只看行數，而是閱讀抽出的片名後發現問題。正式編碼前，我加入排除規則，並以相同種子重新抽樣。
+              </p>
+              <p>
+                第二個限制是分類。初版字詞配對漏掉「偽術奇才」、「肌情告急」等成語改字。處理方法不是隱藏限制，而是加入明示雙關審核，並為本於原題的殘餘分類設定較低信心，留待人工檢查。
+              </p>
+            </div>
+          </section>
+
+          <section id="limits">
+            <div data-copy="en">
+              <h2>Responsibility</h2>
+              <p>
+                AI accelerated source extraction, coding, interface development, and consistency
+                checks. It could not certify the validity of a translation-studies judgement or
+                substitute for the course’s personal verification requirement. Final responsibility
+                for the source use, category decisions, public text, and submission rests with the
+                student.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>責任</h2>
+              <p>
+                AI 加快了資料提取、編碼、介面開發和一致性檢查；但不能證明翻譯研究判斷必然有效，也不能代替課程要求的個人核對。資料使用、分類決定、公開文字和提交責任，最終均屬學生本人。
+              </p>
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>AI Use Declaration</strong> · <span data-en="Recorded 3 December 2026." data-zh="記錄日期：2026 年 12 月 3 日。">Recorded 3 December 2026.</span></p>
+      <p><a href="report.html" data-en="Read the full learning report →" data-zh="閱讀完整學習報告 →">Read the full learning report →</a></p>
+    </footer>
+
+    <script src="shared.js"></script>
+  </body>
+</html>

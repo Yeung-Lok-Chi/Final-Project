@@ -1,0 +1,33 @@
+{
+  "total": 500,
+  "counts": {
+    "literal": {
+      "count": 416,
+      "percentage": 83.2,
+      "definition": "Source-anchored translation"
+    },
+    "formula": {
+      "count": 30,
+      "percentage": 6.0,
+      "definition": "Commercial title formula"
+    },
+    "intertextual": {
+      "count": 38,
+      "percentage": 7.6,
+      "definition": "Intertextual / prior-title reference"
+    },
+    "wordplay": {
+      "count": 16,
+      "percentage": 3.2,
+      "definition": "Wordplay / homophony"
+    }
+  },
+  "priority_order": [
+    "Explicit wordplay",
+    "Explicit prior-title or franchise reference",
+    "Commercial formula marker",
+    "Source-anchored residual"
+  ],
+  "review_status": "The fixed 50-record sample has been personally checked with no reported issues. The remaining 450 category assignments are AI-assisted drafts.",
+  "known_limitation": "The residual category is intentionally broad because the four required categories do not exhaust Hong Kong title translation strategies."
+}

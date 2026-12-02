@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Learning report for a corpus study of 500 Hong Kong Chinese film title translations."
+    />
+    <title>Learning Report · Hong Kong Title Translation Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#report">Skip to report</a>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">譯</span>
+          <span>
+            <span class="brand-name" data-en="Title Translation Lab" data-zh="港譯片名研究室">Title Translation Lab</span>
+            <span class="brand-caption" data-en="500 Hong Kong film titles" data-zh="500 個香港電影譯名">500 Hong Kong film titles</span>
+          </span>
+        </a>
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-label="Open navigation">Menu</button>
+        <div class="nav-links">
+          <a href="index.html" data-en="Explorer" data-zh="探索器">Explorer</a>
+          <a href="report.html" data-en="Learning report" data-zh="學習報告">Learning report</a>
+          <a href="codebook.html" data-en="Codebook" data-zh="編碼手冊">Codebook</a>
+          <a href="quality-check.html" data-en="50-title check" data-zh="50 筆核對">50-title check</a>
+          <a href="ai-use.html" data-en="AI use" data-zh="AI 使用聲明">AI use</a>
+        </div>
+        <div class="language-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="zh" aria-pressed="false">繁中</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <header class="page-hero">
+        <p class="eyebrow" data-en="Learning report" data-zh="學習報告">Learning report</p>
+        <h1 data-en="From a catalogue to a question." data-zh="由片目出發，問出一個問題。">From a catalogue to a question.</h1>
+        <p data-en="How Hong Kong turns foreign film titles into recognisable, memorable Chinese names." data-zh="香港如何把外語片名轉化為易讀、易記又具市場辨識度的中文名稱。">
+          How Hong Kong turns foreign film titles into recognisable, memorable Chinese names.
+        </p>
+      </header>
+
+      <div class="prose-layout">
+        <aside class="toc" aria-label="Report contents">
+          <strong data-en="On this page" data-zh="本頁內容">On this page</strong>
+          <a href="#origin" data-en="1. Origin" data-zh="1. 緣起">1. Origin</a>
+          <a href="#background" data-en="2. Background" data-zh="2. 背景">2. Background</a>
+          <a href="#gap" data-en="3. Gap" data-zh="3. 研究缺口">3. Gap</a>
+          <a href="#questions" data-en="4. Questions" data-zh="4. 問題">4. Questions</a>
+          <a href="#method" data-en="5. Method" data-zh="5. 方法">5. Method</a>
+          <a href="#analysis" data-en="6. Analysis" data-zh="6. 分析">6. Analysis</a>
+          <a href="#conclusion" data-en="7. Conclusion" data-zh="7. 結論">7. Conclusion</a>
+          <a href="#reflection" data-en="8. Reflection" data-zh="8. 反思">8. Reflection</a>
+        </aside>
+
+        <article class="longform" id="report">
+          <div id="reportDataError" class="status-banner" hidden></div>
+
+          <section id="origin">
+            <div data-copy="en">
+              <h2>Origin</h2>
+              <p>
+                I chose film title translation because it is one of the places where Hong Kong
+                audiences meet translation most often, but where translation is rarely noticed as
+                translation. A title has to do several jobs at once: identify a film, communicate
+                genre, sound appealing in a cinema listing, and remain memorable after the trailer
+                ends.
+              </p>
+              <p>
+                The subject also has a personal entry point. Hong Kong foreign-film titles are full
+                of familiar commercial language: “奇緣”, “總動員”, “殺機”, and other four-character
+                patterns. These names can feel obvious once encountered, yet they are the result of
+                repeated choices made under commercial constraints. I wanted to know whether the
+                memorable, inventive examples are representative or exceptional.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>緣起</h2>
+              <p>
+                我選擇電影譯名，是因為它既是香港觀眾最常接觸翻譯的地方之一，也是最容易被忽略其「翻譯性」的地方。一個片名要同時辨識作品、提示類型、吸引觀眾，還要在一輪預告片之後留在記憶中。
+              </p>
+              <p>
+                我對外語片港譯也很熟悉：奇緣、總動員、殺機，以及其他四字格式經常出現。這些名稱看似理所當然，實際上是發行、宣傳和文化慣例共同作用的結果。我想知道：那些特別有創意的例子究竟代表整個片目，還是只是少數？
+              </p>
+            </div>
+          </section>
+
+          <section id="background">
+            <div data-copy="en">
+              <h2>Background</h2>
+              <p>
+                Translation-studies work on titles often treats them as a form of cultural
+                adaptation rather than a neutral label. Venuti’s distinction between foreignising
+                and domesticating translation is useful here: a sound-based title may keep the
+                foreign name audible, while a formulaic title moves the film toward target-culture
+                expectations. Toury’s idea of translational norms explains why recurring patterns
+                can become “normal” without any one translator inventing them from scratch.
+              </p>
+              <p>
+                Wordplay requires a different lens. Delabastita treats puns as a problem of
+                simultaneous form and meaning: a translator may reproduce the cue, replace it with
+                another cue, compensate elsewhere, or accept that the effect will change. This is
+                especially important in Cantonese, where an apparently small character change can
+                activate an idiom, a homophone, or a local colloquial expression.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>背景</h2>
+              <p>
+                電影譯名研究通常不會把片名視為中性的標籤，而是文化改寫和市場定位的一部分。Venuti 的「歸化／異化」框架有助區分：音譯式片名保留外語名稱的可聽性，公式化片名則把作品拉向目標文化的觀影期待。Toury 的翻譯規範概念也可解釋，為何某些格式會成為慣例，而不必由某一位譯者從零發明。
+              </p>
+              <p>
+                雙關需要另一套分析角度。Delabastita 指出，雙關同時牽涉形式和意義；譯者可以保留線索、以另一組線索替代、在別處補償，或接受效果的改變。粵語尤其重要，一個細微的用字改變，就可能喚起成語、諧音或本地口語。
+              </p>
+            </div>
+          </section>
+
+          <section id="gap">
+            <div data-copy="en">
+              <h2>Gap</h2>
+              <p>
+                Existing catalogues, including Play It Again, perform an indispensable descriptive
+                role: they preserve the original title, the Hong Kong Chinese title, the release
+                year, and a route back to the source record. What is less available is a small,
+                transparent, searchable dataset that applies one explicit coding scheme to many
+                recent titles at once.
+              </p>
+              <p>
+                This project does not claim to invent the study of title translation. Its gap is
+                narrower: the public catalogue is not organised for comparison across strategies.
+                By sampling rather than cherry-picking, and by publishing the decision rules and
+                data links, the project turns individual anecdotes into a visible distribution that
+                another reader can inspect.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>研究缺口</h2>
+              <p>
+                包括故影集在內的現有片目，已承擔重要的描述工作：保存英文原名、香港中文譯名、上映年份，並提供回到原始記錄的路徑。較少見到的是：以一套公開、可檢查的編碼規則，同時整理大量近年片名，並讓讀者搜尋和比較的資料集。
+              </p>
+              <p>
+                本專題並非宣稱首次研究電影譯名，而是處理一個較窄的缺口：現有目錄不是按翻譯策略組織，難以比較。透過隨機抽樣而不是挑選有趣例子，並公開規則、資料及來源連結，個別趣聞便能轉化成可檢查的分佈。
+              </p>
+            </div>
+          </section>
+
+          <section id="questions">
+            <div data-copy="en">
+              <h2>Questions</h2>
+              <ol>
+                <li>Among recent Hong Kong releases, how common is source-anchored translation compared with more visibly creative strategies?</li>
+                <li>Which commercial formulas recur often enough to function as a shared title vocabulary?</li>
+                <li>How often does a title depend on an earlier film, franchise, or familiar cultural expression?</li>
+                <li>Can search, filters, linked charts, and a data grid make those patterns easier to check than a flat list?</li>
+              </ol>
+            </div>
+            <div data-copy="zh">
+              <h2>問題</h2>
+              <ol>
+                <li>在近年香港上映電影中，與更具創意的策略相比，本於原題的翻譯有多普遍？</li>
+                <li>哪些商業公式重複得足夠多，足以形成共同的片名詞彙？</li>
+                <li>有多少片名依賴舊片、系列作品或熟悉的文化表達？</li>
+                <li>搜尋、篩選、連動圖表和資料表，是否比平坦清單更能幫助檢查這些模式？</li>
+              </ol>
+            </div>
+          </section>
+
+          <section id="method">
+            <div data-copy="en">
+              <h2>Method</h2>
+              <p>
+                The population is the Play It Again Hong Kong release-year category for 2026. I
+                read 37 public index pages and found 739 catalogue rows. Eleven were excluded
+                because the Chinese field explicitly said “沒有中文譯名”. This left 728 eligible
+                title pairs. I used Python’s seeded random generator with seed
+                <strong>20261203</strong> to draw 500 pairs without replacement. The 228 remaining
+                eligible titles were not selected.
+              </p>
+              <p>
+                Each record contains the original title, the Hong Kong title exactly as catalogued,
+                the individual source-page URL and retrieval date, a release-year value, an
+                analysis title without a trailing platform or festival label, the category, the
+                subpattern, a coding reason, coding confidence, and
+                <code>human_checked</code> (false for an unverified record and true after personal
+                verification). The displayed Chinese title remains unchanged so
+                that users can audit the source. A separate analysis field removes format labels
+                such as “(Netflix)” and uses the first listed translation when a page gives variants.
+              </p>
+              <div class="callout">
+                <strong>Codebook revision log.</strong> A pilot review of the first 30 provisional
+                rows exposed 11 records that were not translations at all. I added an exclusion
+                rule and re-drew the sample before coding. A second revision added an explicit
+                wordplay audit after pattern matching missed idiom substitutions. The final
+                categories follow one precedence order: explicit wordplay, prior-title/property
+                reference, formula marker, then source-anchored residual.
+              </div>
+              <p>
+                A second fixed sample of 50 records was checked automatically against the individual
+                movie pages. All 50 displayed title pairs matched their source pages exactly. The
+                student then personally reviewed those 50 entries on the review page and reported no
+                issues. They are now marked <code>human_checked=true</code>; the remaining 450
+                categories remain AI-assisted drafts.
+              </p>
+              <p>
+                The source site cautions that its information may contain errors. It encourages
+                citation and links to Creative Commons material, but does not state a blanket CC
+                licence for the whole catalogue. For that reason this public site publishes only
+                short title pairs needed for analysis, attributes the catalogue and links every
+                row, and does not copy posters or editorial text.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>方法</h2>
+              <p>
+                研究母體是故影集「香港上映年份 2026」分類。我讀取了 37 個公開索引頁，共找到 739 行記錄；其中 11 行的中文欄明確標示「沒有中文譯名」，因此剔除，餘下 728 組合資格片名對照。我使用 Python 的固定種子隨機產生器，種子為 <strong>20261203</strong>，無放回抽取 500 筆；未被抽中的合資格片名共 228 筆。
+              </p>
+              <p>
+                每筆資料包括英文原名、資料庫所載香港中文譯名、逐部電影的來源網址和擷取日期、上映年份、去掉平台／影展尾註後的分析片名、分類、子模式、編碼理由、信心值和 <code>human_checked</code>（未核對為 false，親身核對後為 true）。網站保留原樣譯名供核對；分析時才另設欄位處理「(Netflix)」等格式標記及多個譯名版本。
+              </p>
+              <div class="callout">
+                <strong>編碼手冊修訂記錄。</strong>初版暫定資料的前 30 筆抽樣檢查顯示，其中 11 筆根本不是譯名。我加入排除規則，並在正式編碼前重新抽樣。第二輪修訂加入明示雙關審核，因為單靠字詞模式會漏掉成語改字。最終分類依序判斷：明示雙關、舊片／既有作品引用、公式標記、本於原題的殘餘分類。
+              </div>
+              <p>
+                另一個 50 筆固定樣本已與逐部電影原頁自動比對，50 組片名全部完全一致。學生其後在「50 筆核對」頁親身審閱這 50 筆，並表示沒有發現問題；它們現已標記為 <code>human_checked=true</code>。其餘 450 筆分類仍屬 AI 輔助初稿。
+              </p>
+              <p>
+                來源網站提醒其資料未必完全準確，鼓勵引用，並提到 Creative Commons 資訊，但沒有為整個資料庫提供概括式 CC 授權。因此本網站只刊載分析所需的簡短片名對照，標明來源並逐筆連回原頁，不重製海報或長篇編輯文字。
+              </p>
+            </div>
+          </section>
+
+          <section id="analysis">
+            <div data-copy="en">
+              <h2>Analysis</h2>
+              <p>
+                The headline is a strong tilt toward source-anchored translation. In the
+                <a href="index.html">Four Strategies</a> donut chart,
+                <strong><span id="reportTotal">500</span> titles</strong> are divided into 416
+                literal/source-anchored translations, 30 commercial formulas, 38 prior-title or
+                topic references, and 16 wordplay cases. The three overtly creative strategies
+                together account for <strong><span id="reportNonLiteral">84 (16.8%)</span></strong>
+                of the sample.
+              </p>
+              <figure class="report-figure">
+                <div id="strategyBars" class="mini-bars" aria-label="Strategy distribution"></div>
+                <figcaption>
+                  Figure 1. Category shares in the 500-title sample. Select a bar to open that
+                  filtered view in the interactive explorer.
+                </figcaption>
+              </figure>
+              <p>
+                The <a href="index.html#treemapChart">Strategy-Pattern Treemap</a> makes the same
+                point hierarchically. Most of the area belongs to the broad residual category,
+                which is useful but deliberately cautious: the four required categories do not
+                capture every possible title procedure. Formula cases cluster around markers such
+                as 總動員, 奇緣, 特攻隊, 風暴, 秘史, 智能, and 殺神. Intertextual cases include
+                sequels that reuse an established Chinese franchise name and titles that echo a
+                familiar television programme or cultural phrase.
+              </p>
+              <p>
+                The Bilingual Co-occurrence Network links recurring English title words to recurring
+                Chinese title terms. It is a discovery tool rather than a translation dictionary:
+                an edge means the two expressions occur in the same title pair. After removing
+                boilerplate such as 劇場版 and 電影, the network highlights relations such as
+                “untold” with 傳奇 and “girls” with 少女. Those edges point to catalogue subgenres
+                and series vocabulary, not one-to-one lexical equivalents.
+              </p>
+              <p>
+                The <a href="index.html#kwicTerm">Bilingual KWIC Viewer</a> shows how a selected
+                English word or Chinese character sequence recurs in context. It is especially
+                useful for comparing repeated marketing language against the source titles. The
+                <a href="index.html#filmsBody">Interactive Data Grid</a> keeps the evidence visible:
+                users can sort, inspect every source link, and export the active subset. The
+                <a href="index.html#donutChart">Four Strategies Donut</a> and
+                <a href="index.html#treemapChart">Strategy-Pattern Treemap</a> also update with the
+                search and filters.
+              </p>
+              <p>
+                Several individual cases show why a priority rule is needed.
+                <em>Husbands in Action</em> → 人夫總動員 is a clear formula choice.
+                <em>No Rest for the Wicked</em> → 我和殭屍有個虐戀 borrows a familiar television
+                title frame. <em>The Breadwinner</em> → 家庭主夫 reverses the familiar 家庭主婦,
+                creating a compact role-based joke. <em>The Electric Kiss</em> → 觸電奇緣 combines
+                semantic content with the 奇緣 template, but no independent pun takes precedence,
+                so it stays in the formula category.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>分析</h2>
+              <p>
+                最明顯的結果，是本於原題的翻譯佔大多數。在「四種策略」圓環圖中，<strong><span>500</span> 個片名</strong>分為 416 個直譯／本於原題、30 個套用公式、38 個借用舊片／話題，以及 16 個雙關／諧音。三種較明顯的創意策略合共只佔 <strong>84 筆（16.8%）</strong>。
+              </p>
+              <figure class="report-figure">
+                <div class="mini-bars" aria-label="策略分佈">
+                  <div class="mini-bar-row"><span>直譯／本於原題</span><span class="mini-bar-track"><span class="mini-bar-fill" style="width:83.2%;--bar:#2878da"></span></span><strong>416 · 83.2%</strong></div>
+                  <div class="mini-bar-row"><span>套用公式</span><span class="mini-bar-track"><span class="mini-bar-fill" style="width:6%;--bar:#efa329"></span></span><strong>30 · 6.0%</strong></div>
+                  <div class="mini-bar-row"><span>借用舊片／話題</span><span class="mini-bar-track"><span class="mini-bar-fill" style="width:7.6%;--bar:#e44762"></span></span><strong>38 · 7.6%</strong></div>
+                  <div class="mini-bar-row"><span>雙關／諧音</span><span class="mini-bar-track"><span class="mini-bar-fill" style="width:3.2%;--bar:#7657d8"></span></span><strong>16 · 3.2%</strong></div>
+                </div>
+                <figcaption>圖一：500 筆樣本的策略比例。點擊探索器中的長條可打開相應篩選結果。</figcaption>
+              </figure>
+              <p>
+                「策略—子模式樹狀圖」以層級方式呈現同一結果。大部分面積落入範圍較廣的殘餘分類；這種處理有用但審慎，因為指定的四類不能窮盡所有片名翻譯手法。公式例子集中於總動員、奇緣、特攻隊、風暴、秘史、智能和殺神等標記。互文例子包括沿用既有中文系列名稱的續集，以及呼應熟悉電視節目或文化表達的片名。
+              </p>
+              <p>
+                「中英共現網絡」把重複出現的英文片名詞彙與中文譯名用語連起來。它是探索工具，不是翻譯詞典：一條線代表兩種表達出現在同一組片名對照。移除劇場版、電影等格式詞後，網絡可顯示例如 untold 與傳奇、girls 與少女的關係。這些連線指向目錄中的子類型和系列詞彙，並非一對一詞義對應。
+              </p>
+              <p>
+                「雙語 KWIC 語境瀏覽器」顯示所選英文詞或中文字串如何在不同片名中重複，特別便於比較固定宣傳語言與英文原名。「互動資料表」則讓證據保持可見：可排序、逐一查看來源，並匯出目前篩選結果。「四種策略」圓環圖和「策略—子模式樹狀圖」亦會隨搜尋與篩選更新。
+              </p>
+              <p>
+                個別例子顯示為何需要先後規則。<em>Husbands in Action</em> → 人夫總動員 是清楚的公式選擇；<em>No Rest for the Wicked</em> → 我和殭屍有個虐戀 借用了熟悉的電視劇名句式；<em>The Breadwinner</em> → 家庭主夫 反轉「家庭主婦」，形成簡短的角色笑點；<em>The Electric Kiss</em> → 觸電奇緣 結合語意和奇緣模板，但沒有獨立雙關，因此仍歸入公式。
+              </p>
+            </div>
+          </section>
+
+          <section id="conclusion">
+            <div data-copy="en">
+              <h2>Conclusion</h2>
+              <p>
+                The project shows that Hong Kong title translation in this 2026 sample is
+                predominantly source-anchored, even when the wording is not strictly literal. The
+                memorable formula, franchise, and pun examples are real, but they are a visible
+                minority rather than the default. That finding matters because public discussion
+                often remembers the most creative cases and forgets the much larger set of
+                relatively direct renderings.
+              </p>
+              <p>
+                The explorer achieves three linked goals: it makes the 500 pairs traceable, lets
+                users compare them through complementary views, and keeps interpretation tied to
+                an auditable table. It also makes the project's limits visible. The residual
+                category is broad, the classifications need personal review, and the 2026
+                release-year frame cannot stand in for the entire history of Hong Kong title
+                translation.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>結論</h2>
+              <p>
+                本專題顯示，在 2026 年樣本中，香港片名翻譯以本於原題者為主，即使措辭未必嚴格逐字對應。公式、系列引用和雙關的例子確實存在，但屬於可見的少數，而非默認做法。這一點值得注意，因為公眾討論往往記住最創意的案例，卻忽略數量大得多的相對直接翻譯。
+              </p>
+              <p>
+                探索器達成了三個互相關聯的目標：讓 500 組片名可追溯；以互補視圖讓使用者比較；並把所有解釋連回可審核的資料表。它同時呈現限制：殘餘分類範圍較廣、分類仍需個人核對，而 2026 年上映片目不能代表香港片名翻譯的完整歷史。
+              </p>
+            </div>
+          </section>
+
+          <section id="reflection">
+            <div data-copy="en">
+              <h2>Reflection</h2>
+              <p>
+                The hardest part was not writing the website. It was making the coding decision
+                reproducible. A title such as 觸電奇緣 could plausibly be literal, formulaic, or
+                playful depending on where the analyst draws the boundary. The useful solution was
+                not to pretend the categories were objective, but to state a priority order, give
+                reasons, flag confidence, and preserve boundary examples.
+              </p>
+              <p>
+                AI could collect the catalogue pages, normalise the data, detect repeated textual
+                markers, draft the interface, and expose patterns at scale. It could not supply the
+                required personal verification or decide every Cantonese allusion with certainty.
+                AI also required checking: the first collection included records explicitly marked
+                “no Chinese title”, which a clean source audit revealed. The lesson is that AI is
+                effective for scaffolding and pattern finding, while sampling logic, category
+                judgement, and public claims still require human responsibility.
+              </p>
+              <p>
+                A next version would add a second human coder for part of the sample, report
+                agreement, separate literal and transliterated titles, distinguish sequels from
+                broader intertextual references, and compare 2026 with earlier decades. I would also
+                invite a Cantonese speaker to review every proposed pun rather than relying on
+                pattern lists.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <h2>反思</h2>
+              <p>
+                最困難的不是建立網站，而是讓編碼決定可重現。例如「觸電奇緣」可以因分析者界線不同，被視為直譯、公式或帶遊戲性的翻譯。較合理的做法，不是假裝分類完全客觀，而是公開先後規則、填寫理由、標示信心和保留邊界例子。
+              </p>
+              <p>
+                AI 可以讀取目錄頁、整理資料、找出重複標記、草擬介面，並在大規模資料中呈現模式。它不能代替課程要求的個人核對，也不能確定所有粵語互文。AI 亦需要檢查：第一次抽取資料時曾納入明確標示「沒有中文譯名」的記錄，後來靠來源審核發現。我的體會是，AI 適合搭建工具和發現模式；抽樣邏輯、分類判斷和公開結論仍須由人負責。
+              </p>
+              <p>
+                下一版本可加入第二位人類編碼員、計算部分樣本的一致性、區分直譯與音譯、把續集和一般互文引用分開，並比較 2026 年與更早年代。我也會邀請粵語者逐筆審核所有擬定為雙關的片名，而不只依賴字詞模式。
+              </p>
+            </div>
+          </section>
+
+          <section aria-labelledby="integrityTitle">
+            <h2 id="integrityTitle" data-en="Audit panel" data-zh="審核面板">Audit panel</h2>
+            <div data-copy="en">
+              <p>
+                Automated source-page transcription match:
+                <strong id="transcriptionMatches">50/50</strong>. Personally checked records currently
+                recorded in the dataset: <strong id="humanChecks">50</strong>.
+              </p>
+            </div>
+            <div data-copy="zh">
+              <p>
+                逐頁來源轉錄自動比對：<strong>50/50</strong>。目前資料集中已記錄的個人核對：<strong id="humanChecksZh">50</strong>。
+              </p>
+            </div>
+            <p>
+              <a href="quality-check.html" data-en="Open the 50-title review page →" data-zh="前往 50 筆核對頁 →">Open the 50-title review page →</a>
+            </p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>Title Translation Lab</strong> · <span data-en="Learning report and corpus method." data-zh="學習報告與語料庫方法。">Learning report and corpus method.</span></p>
+      <p><a href="index.html" data-en="Return to the interactive explorer" data-zh="返回互動探索器">Return to the interactive explorer</a></p>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="report.js"></script>
+  </body>
+</html>
