@@ -1,4 +1,4 @@
-# The Title Comes First
+# The Title Comes First: A Corpus of Hong Kong Foreign Film Title Translation
 
 An interactive, bilingual corpus of 500 Hong Kong Chinese film-title translations
 sampled from the Play It Again 2026 release-year catalogue.

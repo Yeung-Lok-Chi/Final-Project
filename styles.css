@@ -252,6 +252,16 @@ p {
   font-weight: inherit;
 }
 
+.hero-project-title {
+  max-width: 760px;
+  margin: -0.1rem 0 0.9rem;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1rem, 1.7vw, 1.28rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
 .hero-lede {
   max-width: 720px;
   margin-bottom: 0;
@@ -1193,6 +1203,10 @@ html[data-lang="zh"] [data-copy="en"] {
 }
 
 @media (max-width: 1100px) {
+  .brand-caption {
+    display: none;
+  }
+
   .chart-grid {
     grid-template-columns: repeat(6, minmax(0, 1fr));
   }
