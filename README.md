@@ -1,4 +1,4 @@
-# Hong Kong Film Title Translation Lab
+# The Title Comes First
 
 An interactive, bilingual corpus of 500 Hong Kong Chinese film-title translations
 sampled from the Play It Again 2026 release-year catalogue.

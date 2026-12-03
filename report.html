@@ -7,7 +7,7 @@
       name="description"
       content="Learning report for a corpus study of 500 Hong Kong Chinese film title translations."
     />
-    <title>Learning Report · Hong Kong Title Translation Lab</title>
+    <title>Learning Report · The Title Comes First</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -17,7 +17,7 @@
         <a class="brand" href="index.html">
           <span class="brand-mark">譯</span>
           <span>
-            <span class="brand-name" data-en="Title Translation Lab" data-zh="港譯片名研究室">Title Translation Lab</span>
+            <span class="brand-name" data-en="The Title Comes First" data-zh="片名先登場">The Title Comes First</span>
             <span class="brand-caption" data-en="500 Hong Kong film titles" data-zh="500 個香港電影譯名">500 Hong Kong film titles</span>
           </span>
         </a>
@@ -65,27 +65,25 @@
             <div data-copy="en">
               <h2>Origin</h2>
               <p>
-                I chose film title translation because it is one of the places where Hong Kong
-                audiences meet translation most often, but where translation is rarely noticed as
-                translation. A title has to do several jobs at once: identify a film, communicate
-                genre, sound appealing in a cinema listing, and remain memorable after the trailer
-                ends.
+                I began with a simple observation: a film title is usually the first thing a
+                potential viewer learns about a movie. It often appears before the trailer,
+                synopsis, cast list, or review. An attractive title therefore has to catch attention
+                quickly and make the film memorable enough for someone to investigate further.
               </p>
               <p>
-                The subject also has a personal entry point. Hong Kong foreign-film titles are full
-                of familiar commercial language: “奇緣”, “總動員”, “殺機”, and other four-character
-                patterns. These names can feel obvious once encountered, yet they are the result of
-                repeated choices made under commercial constraints. I wanted to know whether the
-                memorable, inventive examples are representative or exceptional.
+                That made me ask a specific question: which film-title translation strategies do
+                Hong Kong film distributors use most often? Familiar wording such as “奇緣”,
+                “總動員”, and “殺機” suggests that commercial formulas are important. The dataset
+                tests that impression against a larger sample of recent titles.
               </p>
             </div>
             <div data-copy="zh">
               <h2>緣起</h2>
               <p>
-                我選擇電影譯名，是因為它既是香港觀眾最常接觸翻譯的地方之一，也是最容易被忽略其「翻譯性」的地方。一個片名要同時辨識作品、提示類型、吸引觀眾，還要在一輪預告片之後留在記憶中。
+                我從一個簡單的觀察開始：片名通常是準觀眾最先接觸電影的資訊，往往早於預告片、故事簡介、演員名單或影評。因此，一個吸引的片名要迅速抓住注意，並令人願意進一步了解電影。
               </p>
               <p>
-                我對外語片港譯也很熟悉：奇緣、總動員、殺機，以及其他四字格式經常出現。這些名稱看似理所當然，實際上是發行、宣傳和文化慣例共同作用的結果。我想知道：那些特別有創意的例子究竟代表整個片目，還是只是少數？
+                由此我提出更具體的問題：香港電影發行商最常採用哪一種片名翻譯策略？奇緣、總動員、殺機等熟悉的格式，似乎顯示商業公式十分重要。本專題以更大量近年片名，檢驗這個印象是否成立。
               </p>
             </div>
           </section>
@@ -153,19 +151,21 @@
             <div data-copy="en">
               <h2>Questions</h2>
               <ol>
-                <li>Among recent Hong Kong releases, how common is source-anchored translation compared with more visibly creative strategies?</li>
+                <li>Which translation strategy appears most often among Hong Kong titles for 2026 releases?</li>
                 <li>Which commercial formulas recur often enough to function as a shared title vocabulary?</li>
                 <li>How often does a title depend on an earlier film, franchise, or familiar cultural expression?</li>
                 <li>Can search, filters, linked charts, and a data grid make those patterns easier to check than a flat list?</li>
+                <li>Do digital search and global distribution offer plausible explanations for the dominant strategy?</li>
               </ol>
             </div>
             <div data-copy="zh">
               <h2>問題</h2>
               <ol>
-                <li>在近年香港上映電影中，與更具創意的策略相比，本於原題的翻譯有多普遍？</li>
+                <li>在 2026 年上映的港譯片名中，哪一種翻譯策略最常出現？</li>
                 <li>哪些商業公式重複得足夠多，足以形成共同的片名詞彙？</li>
                 <li>有多少片名依賴舊片、系列作品或熟悉的文化表達？</li>
                 <li>搜尋、篩選、連動圖表和資料表，是否比平坦清單更能幫助檢查這些模式？</li>
+                <li>數碼搜尋及全球發行能否為主要策略提供合理解釋？</li>
               </ol>
             </div>
           </section>
@@ -174,12 +174,19 @@
             <div data-copy="en">
               <h2>Method</h2>
               <p>
-                The population is the Play It Again Hong Kong release-year category for 2026. I
-                read 37 public index pages and found 739 catalogue rows. Eleven were excluded
-                because the Chinese field explicitly said “沒有中文譯名”. This left 728 eligible
-                title pairs. I used Python’s seeded random generator with seed
-                <strong>20261203</strong> to draw 500 pairs without replacement. The 228 remaining
-                eligible titles were not selected.
+                I deliberately used one source: Play It Again’s Hong Kong release-year category
+                for 2026. Keeping one catalogue, one title-pair definition, and one source format
+                reduced the risk of AI mixing records or normalising incompatible datasets. I read
+                37 public index pages and found 739 catalogue rows. Eleven were excluded because
+                the Chinese field explicitly said “沒有中文譯名”. This left 728 eligible title
+                pairs. I used Python’s seeded random generator with seed
+                <strong>20261203</strong> to draw 500 pairs without replacement.
+              </p>
+              <p>
+                I restricted the study to 2026 films to examine the most up-to-date pattern in
+                Hong Kong title translation rather than blending several decades with different
+                distribution conditions. The resulting figure describes the recent release frame;
+                it does not claim to represent the full history of Hong Kong title translation.
               </p>
               <p>
                 Each record contains the original title, the Hong Kong title exactly as catalogued,
@@ -201,10 +208,10 @@
               </div>
               <p>
                 A second fixed sample of 50 records was checked automatically against the individual
-                movie pages. All 50 displayed title pairs matched their source pages exactly. The
-                student then personally reviewed those 50 entries on the review page and reported no
-                issues. They are now marked <code>human_checked=true</code>; the remaining 450
-                categories remain AI-assisted drafts.
+                movie pages. All 50 displayed title pairs matched their source pages exactly. I then
+                personally checked the same 50 entries and found no mistakes, so I made no title or
+                category corrections. They are now marked <code>human_checked=true</code>; the
+                remaining 450 categories remain AI-assisted drafts.
               </p>
               <p>
                 The source site cautions that its information may contain errors. It encourages
@@ -217,7 +224,10 @@
             <div data-copy="zh">
               <h2>方法</h2>
               <p>
-                研究母體是故影集「香港上映年份 2026」分類。我讀取了 37 個公開索引頁，共找到 739 行記錄；其中 11 行的中文欄明確標示「沒有中文譯名」，因此剔除，餘下 728 組合資格片名對照。我使用 Python 的固定種子隨機產生器，種子為 <strong>20261203</strong>，無放回抽取 500 筆；未被抽中的合資格片名共 228 筆。
+                我刻意只使用一個來源：故影集的「香港上映年份 2026」分類。單一目錄、單一片名對照定義和單一來源格式，可降低 AI 混合記錄或錯誤統一不同資料集的風險。我讀取了 37 個公開索引頁，共找到 739 行記錄；其中 11 行明確標示「沒有中文譯名」，因此剔除，餘下 728 組合資格片名對照。我再用固定種子 <strong>20261203</strong> 無放回抽取 500 筆。
+              </p>
+              <p>
+                我把樣本限定在 2026 年電影，是為了觀察香港片名翻譯的最新趨勢，避免把不同發行年代與媒介環境混合。結果描述的是這個近年上映框架，不代表香港片名翻譯的完整歷史。
               </p>
               <p>
                 每筆資料包括英文原名、資料庫所載香港中文譯名、逐部電影的來源網址和擷取日期、上映年份、去掉平台／影展尾註後的分析片名、分類、子模式、編碼理由、信心值和 <code>human_checked</code>（未核對為 false，親身核對後為 true）。網站保留原樣譯名供核對；分析時才另設欄位處理「(Netflix)」等格式標記及多個譯名版本。
@@ -226,7 +236,7 @@
                 <strong>編碼手冊修訂記錄。</strong>初版暫定資料的前 30 筆抽樣檢查顯示，其中 11 筆根本不是譯名。我加入排除規則，並在正式編碼前重新抽樣。第二輪修訂加入明示雙關審核，因為單靠字詞模式會漏掉成語改字。最終分類依序判斷：明示雙關、舊片／既有作品引用、公式標記、本於原題的殘餘分類。
               </div>
               <p>
-                另一個 50 筆固定樣本已與逐部電影原頁自動比對，50 組片名全部完全一致。學生其後在「50 筆核對」頁親身審閱這 50 筆，並表示沒有發現問題；它們現已標記為 <code>human_checked=true</code>。其餘 450 筆分類仍屬 AI 輔助初稿。
+                另一個 50 筆固定樣本已與逐部電影原頁自動比對，50 組片名全部完全一致。我其後在「50 筆核對」頁親身審閱這 50 筆，沒有發現錯誤，因此無須修改片名或分類；它們現已標記為 <code>human_checked=true</code>。其餘 450 筆分類仍屬 AI 輔助初稿。
               </p>
               <p>
                 來源網站提醒其資料未必完全準確，鼓勵引用，並提到 Creative Commons 資訊，但沒有為整個資料庫提供概括式 CC 授權。因此本網站只刊載分析所需的簡短片名對照，標明來源並逐筆連回原頁，不重製海報或長篇編輯文字。
@@ -253,6 +263,23 @@
                   filtered view in the interactive explorer.
                 </figcaption>
               </figure>
+              <p>
+                I interpret this dominance as consistent with two distribution pressures. First,
+                viewers can now search easily for a film’s original title, plot, and cast after
+                seeing a Chinese title. An unrelated Cantonese pun may therefore feel misleading,
+                or even disrespectful, when the audience discovers a very different source title.
+                Second, films increasingly launch through global cinema networks and streaming
+                platforms such as Netflix. A consistent Chinese title can reduce confusion for
+                Chinese-speaking viewers encountering the same film through different services and
+                regions.
+              </p>
+              <p>
+                These are plausible explanations, not causal findings. The corpus records title
+                translations, not distributor briefs or audience responses, so the project cannot
+                prove why an individual title was translated in a certain way. The interpretation
+                instead links the observed distribution to the conditions of searchable and global
+                media distribution.
+              </p>
               <p>
                 The <a href="index.html#treemapChart">Strategy-Pattern Treemap</a> makes the same
                 point hierarchically. Most of the area belongs to the broad residual category,
@@ -305,6 +332,12 @@
                 <figcaption>圖一：500 筆樣本的策略比例。點擊探索器中的長條可打開相應篩選結果。</figcaption>
               </figure>
               <p>
+                我認為這種主導地位可從兩個發行環境解釋。第一，觀眾現在很容易在看見中文片名後，搜尋電影的英文原名、劇情和演員。若譯名依賴與原片無關的粵語諧音，觀眾發現原名後可能覺得譯名誤導，甚至不尊重原作。第二，電影愈來愈常透過全球戲院網絡和 Netflix 等串流平台發行。統一的中文片名可減少華語觀眾在不同服務和地區接觸同一電影時的混亂。
+              </p>
+              <p>
+                這些是合理解釋，而非已證實的因果關係。語料庫記錄的是片名翻譯，不是發行商指示或觀眾反應，因此本專題不能證明個別譯名的實際決策原因。分析只是把觀察到的分佈，連繫到可搜尋和全球化的媒介環境。
+              </p>
+              <p>
                 「策略—子模式樹狀圖」以層級方式呈現同一結果。大部分面積落入範圍較廣的殘餘分類；這種處理有用但審慎，因為指定的四類不能窮盡所有片名翻譯手法。公式例子集中於總動員、奇緣、特攻隊、風暴、秘史、智能和殺神等標記。互文例子包括沿用既有中文系列名稱的續集，以及呼應熟悉電視節目或文化表達的片名。
               </p>
               <p>
@@ -331,12 +364,11 @@
                 relatively direct renderings.
               </p>
               <p>
-                The explorer achieves three linked goals: it makes the 500 pairs traceable, lets
-                users compare them through complementary views, and keeps interpretation tied to
-                an auditable table. It also makes the project's limits visible. The residual
-                category is broad, the classifications need personal review, and the 2026
-                release-year frame cannot stand in for the entire history of Hong Kong title
-                translation.
+                The preference for source-anchored titles is consistent with audiences who can
+                search the original title online and with a global release environment that rewards
+                a recognisable, shared Chinese name. Those explanations are interpretations, not
+                causal proof. The explorer contributes by making the 500 pairs traceable, comparable
+                through complementary views, and open to inspection in an auditable table.
               </p>
             </div>
             <div data-copy="zh">
@@ -345,7 +377,7 @@
                 本專題顯示，在 2026 年樣本中，香港片名翻譯以本於原題者為主，即使措辭未必嚴格逐字對應。公式、系列引用和雙關的例子確實存在，但屬於可見的少數，而非默認做法。這一點值得注意，因為公眾討論往往記住最創意的案例，卻忽略數量大得多的相對直接翻譯。
               </p>
               <p>
-                探索器達成了三個互相關聯的目標：讓 500 組片名可追溯；以互補視圖讓使用者比較；並把所有解釋連回可審核的資料表。它同時呈現限制：殘餘分類範圍較廣、分類仍需個人核對，而 2026 年上映片目不能代表香港片名翻譯的完整歷史。
+                本於原題的取向，與觀眾可在網上搜尋英文原名，以及全球發行環境偏好可辨識、共用的中文片名這兩個條件相符。這些是解釋，不是因果證明。探索器的貢獻，是讓 500 組片名可追溯、可從互補角度比較，並能在可審核的資料表中逐項檢查。
               </p>
             </div>
           </section>
@@ -361,13 +393,13 @@
                 reasons, flag confidence, and preserve boundary examples.
               </p>
               <p>
-                AI could collect the catalogue pages, normalise the data, detect repeated textual
-                markers, draft the interface, and expose patterns at scale. It could not supply the
-                required personal verification or decide every Cantonese allusion with certainty.
-                AI also required checking: the first collection included records explicitly marked
-                “no Chinese title”, which a clean source audit revealed. The lesson is that AI is
-                effective for scaffolding and pattern finding, while sampling logic, category
-                judgement, and public claims still require human responsibility.
+                AI was especially useful for scale. It sampled 500 records quickly and consistently,
+                cleaned them into one format, and turned the distribution into charts that made the
+                dominant strategy easier to recognise. Doing the same work manually would have been
+                very time-consuming. AI also helped draft the website and coding tools, but it could
+                not replace personal verification or prove why distributors preferred one strategy.
+                The first collection included records explicitly marked “no Chinese title”, which
+                was caught during review and corrected.
               </p>
               <p>
                 A next version would add a second human coder for part of the sample, report
@@ -383,7 +415,7 @@
                 最困難的不是建立網站，而是讓編碼決定可重現。例如「觸電奇緣」可以因分析者界線不同，被視為直譯、公式或帶遊戲性的翻譯。較合理的做法，不是假裝分類完全客觀，而是公開先後規則、填寫理由、標示信心和保留邊界例子。
               </p>
               <p>
-                AI 可以讀取目錄頁、整理資料、找出重複標記、草擬介面，並在大規模資料中呈現模式。它不能代替課程要求的個人核對，也不能確定所有粵語互文。AI 亦需要檢查：第一次抽取資料時曾納入明確標示「沒有中文譯名」的記錄，後來靠來源審核發現。我的體會是，AI 適合搭建工具和發現模式；抽樣邏輯、分類判斷和公開結論仍須由人負責。
+                AI 最有用的地方是規模。它能快速而一致地抽取 500 筆記錄、整理成同一格式，再把資料轉成圖表，使主要策略更容易辨認；若全部手動處理，會非常耗時。AI 亦協助草擬網站和編碼工具，但不能代替個人核對，也不能證明發行商偏好某種策略的真正原因。第一次抽取資料時曾納入明確標示「沒有中文譯名」的記錄，後來在審核中發現並修正。
               </p>
               <p>
                 下一版本可加入第二位人類編碼員、計算部分樣本的一致性、區分直譯與音譯、把續集和一般互文引用分開，並比較 2026 年與更早年代。我也會邀請粵語者逐筆審核所有擬定為雙關的片名，而不只依賴字詞模式。
@@ -414,7 +446,7 @@
     </main>
 
     <footer class="site-footer">
-      <p><strong>Title Translation Lab</strong> · <span data-en="Learning report and corpus method." data-zh="學習報告與語料庫方法。">Learning report and corpus method.</span></p>
+      <p><strong data-en="The Title Comes First" data-zh="片名先登場">The Title Comes First</strong> · <span data-en="Learning report and corpus method." data-zh="學習報告與語料庫方法。">Learning report and corpus method.</span></p>
       <p><a href="index.html" data-en="Return to the interactive explorer" data-zh="返回互動探索器">Return to the interactive explorer</a></p>
     </footer>
 
